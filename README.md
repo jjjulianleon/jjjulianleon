@@ -32,13 +32,13 @@ I like taking messy, real-world systems and making them correct, tested and easy
 | Project | What it is | Stack |
 |---|---|---|
 | 🗺️ [**Explora USFQ**](https://github.com/jjjulianleon/USFQMap) · [live demo](https://usfq-campus-nav.vercel.app) | 3D campus map with classroom search, walking routes and GPS. 2nd place, Casa Abierta BAD 2026 (team). | React · TypeScript · Three.js |
-| 🎵 [**JamQ**](https://github.com/jjjulianleon/ProyectoAppsDistribuidas) | Shared party music queue replicated across 3 nodes: Raft log for ordered operations, CRDT for likes. Survives leader failure and network partitions. | Python · Docker |
+| 🎵 [**JamQ**](https://github.com/jjjulianleon/jamq) | Shared party music queue replicated across 3 nodes: Raft log for ordered operations, CRDT for likes. Survives leader failure and network partitions. | Python · Docker |
 | 🌊 [**mincutSCM**](https://github.com/jjjulianleon/mincutSCM) · [live demo](https://jjjulianleon.github.io/mincutSCM/) | How many submarine cables must fail to cut a country off? Max-flow / min-cut on the real cable network. | Python · Graph algorithms |
-| 🧩 [**3-SAT → Independent Set**](https://github.com/jjjulianleon/ProyectoFinalAlgoritmosAvanzados) | Polynomial reduction solved with integer programming, with verifiers and brute-force cross-checks. | Python · SciPy MILP |
+| 🧩 [**3-SAT → Independent Set**](https://github.com/jjjulianleon/3sat-independent-set) | Polynomial reduction solved with integer programming, with verifiers and brute-force cross-checks. | Python · SciPy MILP |
 | 🐜 [**FEROMAP**](https://github.com/jjjulianleon/feromap) | Continuous inventory auditing inspired by ant pheromones. Hackathon InnoLabs × Nestlé 2026. | JavaScript |
 | 🔐 [**Layer 2 CTF Lab**](https://github.com/jjjulianleon/ProyectoFinalRedes) | Attack/defense lab for ARP spoofing and MAC flooding. | Python · Networking |
 | 🎬 [**StremioMUBI**](https://github.com/jjjulianleon/StremioMUBI) | Theme and plugins that make Stremio look and feel like MUBI. | CSS · JavaScript |
-| 🗂️ [**UniDex**](https://github.com/jjjulianleon/UnixProductivityApp) | Productivity app for Linux: Obsidian integration, calendar, Kanban and Pomodoro. | Python · PyQt6 |
+| 🗂️ [**UniDex**](https://github.com/jjjulianleon/unidex) | Productivity app for Linux: Obsidian integration, calendar, Kanban and Pomodoro. | Python · PyQt6 |
 
 <sub>Kapak and the restaurant POS are private; happy to walk through them in an interview.</sub>
 
